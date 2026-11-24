@@ -1,0 +1,16 @@
+# Main navigation menu
+main:
+  - title: "Research"
+    url: /research/
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Members"
+    url: /members/
+
+  - title: "News"
+    url: /news/
+
+  - title: "Join Us"
+    url: /join-us/

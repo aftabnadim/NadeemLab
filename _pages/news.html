@@ -1,0 +1,13 @@
+---
+layout: archive
+title: "Our News"
+permalink: /news/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign sorted_news = site.news | sort: "date" | reverse %}
+{% for post in sorted_news %}
+  {% include archive-single.html %}
+{% endfor %}
