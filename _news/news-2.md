@@ -24,5 +24,5 @@ Together the results place mitochondria and pH at the centre of NheABC-mediated 
 cells, which may inform therapeutic strategies against *B. cereus* group infections, both gastrointestinal
 and non-gastrointestinal.
 
-Ullah N, Yabrag A, Pant R, Ramnath V, Lindbäck T, Carroll LM, Puthia M, Nadeem A.
+Ullah N, Yabrag A, Yska A, Pant R, Ramnath V, Lindbäck T, Carroll LM, Puthia M, Nadeem A.
 [Read the paper](https://doi.org/10.1186/s12964-026-03235-x)

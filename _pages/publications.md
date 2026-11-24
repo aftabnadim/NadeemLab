@@ -28,7 +28,7 @@ each entry. A continuously updated record is available on
 
 2. Razooqi Z, Bao K, Yabrag A, Ullah N, Sitaram RT, Lindholm M, Pettersson M, Johansson A, Belibasakis GN, **Nadeem A**\*, Oscarsson J\* (2026). Filifactor alocis FtxA blocks inflammation and apoptosis pathways in monocytic cells. Frontiers in Cellular Infection Microbiology. 16:1745721. doi: 10.3389/fcimb.2026.1745721. \*co-corresponding author [[DOI](https://doi.org/10.3389/fcimb.2026.1745721)]
 
-3. Ullah N, Yabrag A, Pant R, Ramnath V, Lindbäck T, Carroll LM, Puthia M, **Nadeem A** (2026). NheABC is a pH-dependent cytotoxin that targets mitochondria and contributes to the virulence of Bacillus cereus in wound infections. Cell Communication and Signaling. 24(1):500. doi: 10.1186/s12964-026-03235-x. [[DOI](https://doi.org/10.1186/s12964-026-03235-x)]
+3. Ullah N, Yabrag A, Yska A, Pant R, Ramnath V, Lindbäck T, Carroll LM, Puthia M, **Nadeem A** (2026). NheABC is a pH-dependent cytotoxin that targets mitochondria and contributes to the virulence of Bacillus cereus in wound infections. Cell Communication and Signaling. 24(1):500. doi: 10.1186/s12964-026-03235-x. [[DOI](https://doi.org/10.1186/s12964-026-03235-x)]
 
 4. Baryalai P, Irenaeus D, Toh E, Ramstedt M, Uhlin BE, **Nadeem A**\*, Wai SN\* (2025). Hemagglutinin Protease HapA Associated With Vibrio cholerae Outer Membrane Vesicles (OMVs) Disrupts Tight and Adherens Junctions. Journal of Extracellular Vesicles. 14:e70092. doi.org/10.1002/jev2.70092. \*co-corresponding author. [[DOI](https://doi.org/10.1002/jev2.70092)]
 
