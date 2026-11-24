@@ -149,6 +149,42 @@ redirect_from:
   </div>
 </section>
 
+<!-- Featured Research Highlights -->
+<section class="research-highlights">
+  <h2 class="section-title">Research Highlights</h2>
+  <p class="section-desc">
+    Two recent studies from the lab on the <em>Bacillus</em> Nhe toxin — one on how it damages host cells
+    during infection, one on how a single subunit of it can be turned against cancer cells.
+  </p>
+  <div class="highlights-grid">
+    <div class="highlight-card animate-on-scroll delay-1">
+      <div class="card-icon">&#x1F52C;</div>
+      <h3>NheABC targets mitochondria in a pH-dependent way</h3>
+      <p>
+        In epithelial cultures, 3D spheroids and intestinal organoids, the tripartite <em>Bacillus cereus</em>
+        toxin NheABC permeabilises the plasma membrane and damages mitochondria. Cardiolipin and
+        phosphatidylethanolamine promote this activity, which is markedly reduced at acidic pH, and the toxin
+        enhances bacterial colonisation and local inflammation in a murine wound infection model.
+      </p>
+      <p><em>Cell Communication and Signaling</em> 24:500 (2026) ·
+        <a href="https://doi.org/10.1186/s12964-026-03235-x">Read the paper</a></p>
+    </div>
+    <div class="highlight-card animate-on-scroll delay-2">
+      <div class="card-icon">&#x1F48A;</div>
+      <h3>A bacterial protein–oleate complex kills colorectal cancer cells</h3>
+      <p>
+        NheA, the inactive subunit of the Nhe complex, forms a tumoricidal complex with sodium oleate
+        (NheA-O) that binds the tumour cell membrane, induces ACSL4 and suppresses GPX4, driving lipid
+        peroxidation and loss of β-catenin signalling — a ferroptosis-like death, synergistic with RSL3 and
+        blocked by Fer-1. Bacterial α-helical proteins can be engineered into tumoricidal complexes, as
+        their human counterparts can.
+      </p>
+      <p><em>Cell Death Discovery</em> 12:182 (2026) ·
+        <a href="https://doi.org/10.1038/s41420-026-03097-9">Read the paper</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- Latest News -->
 <section class="latest-news">
   <div class="section-header">
