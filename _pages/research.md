@@ -21,8 +21,11 @@ introduce lipid perturbations that contribute to the severity of infection.
 Pore-forming protein toxins secreted by a wide range of bacterial pathogens represent a special class of
 membrane-damaging proteins. They exert cytolytic effects by punching holes into the target cell membrane.
 Mostly synthesised as water-soluble monomers, they undergo a conformational change on contact with the
-target membrane and form membrane-inserted oligomeric pores. In our lab we aim to understand, at molecular
-resolution, how microbial proteins affect lipid membranes and what the host cell does in response.
+target membrane and form membrane-inserted oligomeric pores. We recently discovered a previously unknown
+phenomenon: cell membrane tubulation by the α-PFT MakA (motility-associated killing factor A) secreted by
+*Vibrio cholerae*. In our lab we aim to understand, at molecular resolution, how microbial proteins affect
+lipid membranes and what the host cell does in response, and to harness these toxins for biotechnological
+applications — one of the most promising being cancer treatment.
 
 <br>
 
@@ -76,6 +79,14 @@ modulates tumour-affiliated protein expression.
 bacteria adapt to predation by amoebae — an interaction proposed to be an origin of virulence towards humans —
 and we work on *Acinetobacter baumannii* biofilm and phase variation, and on *Yersinia pseudotuberculosis*
 translocon assemblies.
+
+<br>
+
+## Model Systems
+
+We use several complementary model systems to investigate the role of pore-forming toxins in bacterial
+pathogenesis: intestinal organoids, 3D spheroids, *Acanthamoeba castellanii*, cultured mammalian cell
+lines and murine infection models.
 
 <br>
 

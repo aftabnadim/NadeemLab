@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Join Us"
+title: "Career Opportunities"
 permalink: /join-us/
 author_profile: true
 ---
@@ -9,42 +9,38 @@ author_profile: true
 
 <br>
 
-We study bacterial secreted effector molecules — α-pore-forming toxins, membrane vesicle cargo and the
-protein–lipid complexes that can be engineered from them — and how they remodel host membranes and
-signalling. Current directions include the mechanism of lipid membrane tubulation by α-PFTs, the cellular
-responses they trigger, the role of microbial protein–lipid interactions in pathogenesis, and the
-biotechnological application of bacterial α-PFTs to cancer cell killing.
-
-We welcome enquiries from motivated postdoctoral researchers, doctoral students and master's students with
-a background in microbiology, cell biology, biochemistry, biophysics or membrane biology. Experience with
-protein purification, live-cell imaging, model membrane systems, or infection models is particularly
-relevant, but curiosity and rigour matter more than any single technique.
+We use multidisciplinary approaches to uncover the molecular mechanisms of host–pathogen interaction,
+with a focus on bacterial pore-forming toxins and on harnessing them for biotechnological applications
+such as cancer treatment. Our model systems range from intestinal organoids and 3D spheroids to
+<em>Acanthamoeba castellanii</em> and murine infection models, so there is room for students and
+researchers with backgrounds in microbiology, cell biology, biochemistry and membrane biophysics.
 
 <br>
 
-## Postdoctoral candidates
+## Master's and Bachelor's thesis projects
 
-Applicants are encouraged to develop a project with the group and apply for external fellowships —
-previous group members have been funded through the Kempe Foundation and European schemes, and we are glad
-to support strong candidates through those applications. Send a CV, a short statement of research interests
-and the contact details of two referees.
+We are actively looking for highly motivated students to join our team for Master's and Bachelor's
+thesis projects. Get in touch with a short note about your interests, your background and the timing
+of the project.
 
-## Doctoral students
+## Doctoral candidates
 
-Doctoral positions are advertised through the Department of Molecular Biology at Umeå University. Informal
-enquiries ahead of an advertised call are welcome.
+Doctoral positions are advertised through Umeå University's recruitment system; see the
+[Umeå University vacancies page](https://umu.varbi.com/en/) for current openings in the department.
+Informal enquiries ahead of an advertised call are welcome.
 
-## Master's and project students
+## Postdoctoral researchers
 
-Students at Umeå University looking for a degree project in infection biology, cell biology or membrane
-biophysics should get in touch with a short note about their interests and the timing of the project.
+Prospective postdocs are encouraged to develop a project together with the group and apply for external
+fellowships; previous members have been supported through the Kempe Foundation and European schemes.
+Send a CV, a short statement of research interests and the contact details of two referees.
 
 <br>
 
 ## How to Apply
 
-Write to <aftab.nadeem@umu.se> with **"Application — position type + your name"** in the subject line.
-Please attach your CV and a brief description of your research interests and motivation.
+Write to <aftab.nadeem@umu.se> with **"Application — position type + your name"** in the subject line,
+attaching your CV and a brief description of your research interests and motivation.
 
 <br>
 

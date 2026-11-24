@@ -6,11 +6,14 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Members"
+  - title: "Covers"
+    url: /covers/
+
+  - title: "Team"
     url: /members/
 
   - title: "News"
     url: /news/
 
-  - title: "Join Us"
+  - title: "Career Opportunities"
     url: /join-us/

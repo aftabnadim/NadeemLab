@@ -22,9 +22,10 @@ redirect_from:
         Bacterial <span class="gradient-text-inline">Effector Molecules</span>
       </h1>
       <p class="hero-subtitle">
-        We study how secreted bacterial proteins — in particular α-pore-forming toxins and membrane
-        vesicle cargo — engage host lipid membranes, reshape them, and rewire the signalling of the
-        cells they attack, and how that chemistry can be turned into biotechnology.
+        We use multidisciplinary approaches to uncover the molecular mechanisms of host–pathogen
+        interaction, focusing on how bacterial pore-forming toxins engage and remodel host membranes —
+        and on harnessing those toxins for biotechnological applications, cancer treatment foremost
+        among them.
       </p>
       <div class="hero-actions">
         <a href="{{ base_path }}/research/" class="btn-modern btn-hero-primary">Our Research →</a>
@@ -143,7 +144,7 @@ redirect_from:
     </div>
     <div class="stat-item animate-on-scroll delay-4">
       <div class="stat-number">UCMR</div>
-      <div class="stat-label">Centre Affiliation</div>
+      <div class="stat-label">Umeå Centre for Microbial Research</div>
     </div>
   </div>
 </section>
