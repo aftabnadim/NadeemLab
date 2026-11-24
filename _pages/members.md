@@ -76,6 +76,12 @@ author_profile: true
       <p class="member-role">Postdoctoral Fellow</p>
     </div>
   </div>
+  <div class="member-card">
+    <div class="member-info">
+      <h3 class="member-name">Ekaterina Budyukina</h3>
+      <p class="member-role">Project Student</p>
+    </div>
+  </div>
 </div>
 
 <br><br>
@@ -105,15 +111,9 @@ author_profile: true
 
 <h2 id="Students"></h2>
 
-### Project and Exchange Students
+### Former Project and Exchange Students
 
 <div class="members-grid">
-  <div class="member-card">
-    <div class="member-info">
-      <h3 class="member-name">Ekaterina Budyukina</h3>
-      <p class="member-role">Project Student</p>
-    </div>
-  </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Anne Yska</h3>
