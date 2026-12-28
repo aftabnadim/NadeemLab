@@ -1173,3 +1173,95 @@ a {
     color: black;
   }
 }
+/* ==========================================================================
+   Microscopy gallery and S2Q page
+   ========================================================================== */
+
+.micro-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: $spacing-6;
+  margin: $spacing-6 0;
+
+  figure {
+    margin: 0;
+    background: white;
+    border-radius: $radius-xl;
+    overflow: hidden;
+    box-shadow: $shadow-md;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: $shadow-lg;
+    }
+  }
+
+  a { display: block; background: #000; }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
+
+  figcaption {
+    font-family: inherit;
+    padding: 0.6rem 0.8rem 0.8rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: #444;
+  }
+}
+
+.micro-wide {
+  margin: $spacing-6 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: $radius-xl;
+    box-shadow: $shadow-md;
+  }
+
+  figcaption {
+    font-family: inherit;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #555;
+  }
+}
+
+.micro-credit {
+  font-size: 0.8rem;
+  color: #666;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 0.8rem;
+}
+
+.s2q-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: $spacing-6 0;
+
+  .btn-modern.btn-hero-secondary {
+    background: white;
+    color: $lab-primary;
+    border: 1px solid $lab-primary;
+
+    &:hover { background: $lab-primary-bg; }
+  }
+}
+
+.s2q-paper {
+  background: $lab-primary-bg;
+  border-left: 4px solid $lab-primary;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0 1.25rem;
+
+  p { margin: 0; }
+}

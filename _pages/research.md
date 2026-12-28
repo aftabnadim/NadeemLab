@@ -90,6 +90,15 @@ lines and murine infection models.
 
 <br>
 
+## Imaging and Quantification
+
+To measure what toxins do to cells, one cell at a time, we developed **S2Q**, a free desktop application
+that segments cells in microscopy images, lets us correct the masks, measures every cell and plots the
+results. Read more on the [S2Q page]({{ base_path }}/s2q/), or browse images from the project in our
+[microscopy gallery]({{ base_path }}/microscopy/).
+
+<br>
+
 ## Related Links
 
 - [Aftab Nadeem Lab at Umeå University](https://www.umu.se/en/research/groups/aftab-nadeem-lab/)

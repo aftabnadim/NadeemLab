@@ -3,6 +3,12 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Microscopy"
+    url: /microscopy/
+
+  - title: "S2Q"
+    url: /s2q/
+
   - title: "Publications"
     url: /publications/
 
