@@ -217,11 +217,38 @@ a {
     content: '';
     position: absolute;
     inset: 0;
+    // Fluorescence image, darkened on the text side so the text stays readable
     background:
-      radial-gradient(ellipse 80% 60% at 20% 50%, rgba(15, 110, 122, 0.15) 0%, transparent 60%),
-      radial-gradient(ellipse 60% 50% at 80% 30%, rgba(29, 95, 168, 0.12) 0%, transparent 50%),
-      radial-gradient(ellipse 40% 40% at 50% 80%, rgba(8, 168, 120, 0.08) 0%, transparent 40%);
+      linear-gradient(90deg, rgba(11, 9, 20, 0.86) 0%, rgba(11, 9, 20, 0.74) 48%, rgba(11, 9, 20, 0.12) 82%, rgba(11, 9, 20, 0.05) 100%),
+      url("../../figures/home/hero-cells.jpg") center / cover no-repeat;
     z-index: 0;
+
+    @media (max-width: 900px) {
+      background:
+        linear-gradient(rgba(11, 9, 20, 0.72), rgba(11, 9, 20, 0.72)),
+        url("../../figures/home/hero-cells.jpg") center / cover no-repeat;
+    }
+  }
+
+  .hero-credit {
+    position: absolute;
+    right: 14px;
+    bottom: 10px;
+    z-index: 1;
+    margin: 0;
+    padding: 3px 10px;
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(11, 9, 20, 0.65);
+    border-radius: $radius-full;
+
+    @media (max-width: 900px) {
+      position: relative;
+      right: auto;
+      bottom: auto;
+      margin-top: 28px;
+      text-align: center;
+    }
   }
 
   // Animated grid overlay
@@ -302,7 +329,7 @@ a {
 
     .hero-subtitle {
       font-size: 1.15rem;
-      color: rgba(255, 255, 255, 0.7);
+      color: rgba(255, 255, 255, 0.88);
       line-height: 1.7;
       margin-bottom: 32px;
       max-width: 520px;

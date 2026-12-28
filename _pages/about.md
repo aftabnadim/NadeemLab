@@ -32,23 +32,8 @@ redirect_from:
         <a href="{{ base_path }}/members/" class="btn-modern btn-hero-secondary">Meet the Team</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-molecule">
-        <div class="molecule-ring"></div>
-        <div class="molecule-ring"></div>
-        <div class="molecule-ring"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-dot"></div>
-        <div class="molecule-center">🦠</div>
-      </div>
-    </div>
   </div>
+  <p class="hero-credit">DLD1 cells: nuclei (blue), galectin-3 (green), NKCC1 (magenta)</p>
 </section>
 
 <!-- Research Highlights -->
