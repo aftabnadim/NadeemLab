@@ -20,9 +20,10 @@ segmentation masks made in S2Q. Click any image to see it larger.
 ## Mitochondrial membrane potential after *Bacillus cereus* toxin exposure
 
 DLD1 colorectal cancer cells stained with TMRM (red), which accumulates in mitochondria with an intact
-membrane potential, and Hoechst 33342 (blue, nuclei). Supernatant of *B. cereus* strain 75/95 collapses
-the TMRM signal in most cells; the supernatant of the Δ*nheBC* mutant, which lacks the Nhe enterotoxin,
-largely preserves it. Spark Cyto (Tecan), 10×; central crops of each field.
+membrane potential, and Hoechst 33342 (blue, nuclei). In these fields, the TMRM signal is lower after
+exposure to supernatant of *B. cereus* strain 75/95 than in the control, but not after supernatant of the
+Δ*nheBC* mutant, which lacks the NheB and NheC components of the Nhe enterotoxin. One field was imaged per
+condition. Spark Cyto (Tecan), 10×; central crops of each field.
 
 <div class="micro-gallery">
   <figure>
@@ -39,7 +40,7 @@ largely preserves it. Spark Cyto (Tecan), 10×; central crops of each field.
   </figure>
   <figure>
     <a href="{{ base_path }}/figures/microscopy/tmrm_control_outlines.jpg"><img src="{{ base_path }}/figures/microscopy/tmrm_control_outlines.jpg" alt="Control field with corrected S2Q cell outlines" loading="lazy"></a>
-    <figcaption>Control field with corrected S2Q cell masks, used to measure TMRM per cell</figcaption>
+    <figcaption>Control field with the corrected S2Q masks (nuclei, grown by 10 pixels) used to measure TMRM per cell</figcaption>
   </figure>
 </div>
 
@@ -47,13 +48,13 @@ largely preserves it. Spark Cyto (Tecan), 10×; central crops of each field.
 
 ## Confocal imaging of DLD1 cells
 
-Three-channel confocal images of DLD1 cells (Leica SP8, 63×/1.40 oil), segmented in S2Q. The yellow line
+Confocal images of DLD1 cells (Leica SP8, 63×/1.40 oil). The straight yellow line in the second image
 marks an intensity profile drawn across the cells in the S2Q editor.
 
 <div class="micro-gallery">
   <figure>
-    <a href="{{ base_path }}/figures/microscopy/confocal_composite.jpg"><img src="{{ base_path }}/figures/microscopy/confocal_composite.jpg" alt="Three-channel confocal composite of DLD1 cells: nuclei blue, cytoplasm green, membrane magenta" loading="lazy"></a>
-    <figcaption>Nuclei (blue), cytoplasm (green) and cell membrane (magenta)</figcaption>
+    <a href="{{ base_path }}/figures/microscopy/confocal_composite.jpg"><img src="{{ base_path }}/figures/microscopy/confocal_composite.jpg" alt="Three-channel confocal composite of DLD1 cells: DAPI blue, galectin-3 green, NKCC1 magenta" loading="lazy"></a>
+    <figcaption>Nuclei (DAPI, blue), galectin-3 (green) and NKCC1 (magenta)</figcaption>
   </figure>
   <figure>
     <a href="{{ base_path }}/figures/microscopy/confocal_outlines.jpg"><img src="{{ base_path }}/figures/microscopy/confocal_outlines.jpg" alt="The same field with 52 cell outlines and a line profile" loading="lazy"></a>

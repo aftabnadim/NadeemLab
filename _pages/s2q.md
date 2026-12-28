@@ -49,9 +49,9 @@ The manuscript describes the application and tests it on our own imaging data:
   0.39 and 0.24 for the pretrained fluorescence model.
 - **Speed.** On a GPU, Cellpose-SAM segments a 2048 × 2048 image in 4.6 s instead of 70 s on the CPU,
   a 15-fold speed-up, and the CPU and GPU masks agree.
-- **A biological test case.** Per-cell TMRM measurements show that supernatant of *Bacillus cereus* 75/95
-  collapses the mitochondrial membrane potential of DLD1 cells, and that the Δ*nheBC* mutant does much
-  less damage. See the images in our [microscopy gallery]({{ base_path }}/microscopy/).
+- **A biological test case.** S2Q measured TMRM, a dye for mitochondrial membrane potential, in about 4,100
+  DLD1 cells. The signal was lower after *Bacillus cereus* 75/95 supernatant than in the control, but not
+  after Δ*nheBC* supernatant (one imaged field per condition). See the images in our [microscopy gallery]({{ base_path }}/microscopy/).
 - **Plots and statistics.** The companion S2QPlotting draws 126 chart types from S2Q's tables or any CSV
   or Excel file, picks a suitable statistical test and says why.
 
