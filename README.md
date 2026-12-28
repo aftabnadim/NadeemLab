@@ -33,7 +33,7 @@ _pages/
   news.html              News archive
 _news/                   One Markdown file per news item
 _sass/                   Theme styles (_custom-variables.scss holds the colour palette)
-images/lab-logo.png      Logo and author-profile avatar
+images/lab-logo.png      Logo shown in the header
 figures/members/         Member photographs (referenced from members.md)
 ```
 
@@ -42,7 +42,8 @@ figures/members/         Member photographs (referenced from members.md)
 - **Add a news item**: create `_news/news-N.md` with front matter `title`, `excerpt`, `collection: news`, `date`.
 - **Add a member**: copy a `member-card` block in `_pages/members.md`; place the photo in `figures/members/`
   and reference it as `{{ base_path }}/figures/members/NAME.jpg`.
-- **Change colours**: edit `$lab-primary` and the related variables at the top of `_sass/_custom-variables.scss`.
+- **Change colours**: edit `$lab-primary` in `_sass/_custom-variables.scss`; the page styles are in `_sass/_custom-theme.scss`.
+- **After changing styles or scripts**: raise the `?v=` number in `_includes/head.html` or `_includes/scripts.html` so browsers load the new file.
 - **Internal links** must go through `{{ base_path }}` because the site is served from a repository sub-path.
 
 ## Deployment

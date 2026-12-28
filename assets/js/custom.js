@@ -116,7 +116,18 @@
   // Initialize on DOM ready
   // ==========================================================================
 
+  function initMenu() {
+    var btn = document.querySelector('.menu-toggle');
+    var menu = document.getElementById('main-menu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', function() {
+      var open = menu.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
   function init() {
+    initMenu();
     initBackToTop();
     initScrollAnimations();
     initSmoothScroll();

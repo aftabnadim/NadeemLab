@@ -5,8 +5,6 @@ collection: news
 date: 2026-09-18
 ---
 
-<br>
-
 Our study on the tripartite *Bacillus cereus* toxin NheABC is out in **Cell Communication and Signaling**
 (24:500). Among the pore-forming-toxin-producing strains we tested, *B. cereus* group strain 75/95 caused
 pronounced membrane permeabilisation in epithelial cells, which led us to ask what its NheABC toxin

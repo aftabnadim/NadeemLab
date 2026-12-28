@@ -3,16 +3,13 @@ layout: archive
 title: "Journal Covers"
 permalink: /covers/
 author_profile: true
+description: "Work from the group featured on journal covers."
 ---
 
 {% include base_path %}
 
-<br>
-
 Work from the group has been featured on journal covers. The legends below are those published with the
 cover images.
-
-<br>
 
 ## International Journal of Cancer (2021)
 
@@ -24,8 +21,6 @@ perinuclear region of the tumour cell. The MakA-mediated alteration of β-cateni
 cancer cells led to inhibition of β-catenin-mediated tumour cell proliferation.
 
 *Nadeem et al., 2021 — [Suppression of β-catenin signaling in colon carcinoma cells by a bacterial protein](https://doi.org/10.1002/ijc.33562)*
-
-<br>
 
 ## PLOS Pathogens (2021)
 
@@ -39,8 +34,3 @@ ultimately leads to activation of autophagy.
 
 *Nadeem et al., 2021 — [cover image](https://doi.org/10.1371/image.ppat.v17.i03.g001) ·
 [article](https://doi.org/10.1371/journal.ppat.1009414)*
-
-<br>
-
-*Cover images can be added by placing the files in <code>figures/covers/</code> and referencing them as
-`![legend]({{ base_path }}/figures/covers/NAME.png)`.*

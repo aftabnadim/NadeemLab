@@ -3,24 +3,19 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+description: "Preprints, peer-reviewed articles and other publications from the group."
 ---
 
 {% include base_path %}
-
-<br>
 
 **Nadeem A** is shown in bold; \* marks equal contribution or co-corresponding authorship as indicated in
 each entry. A continuously updated record is available on
 [ORCID 0000-0002-1439-6216](https://orcid.org/0000-0002-1439-6216) and on the
 [Umeå University group page](https://www.umu.se/en/research/groups/aftab-nadeem-lab/).
 
-<br>
-
 ## Preprints
 
 1. Alam A, Yabrag A, Ullah N, Sten R, Åden J, Bodra N, Pace H, Bally M, Persson K, Uhlin BE, Wai SN, **Nadeem A** (2026). Mechanisms involved in the lipid membrane tubulation activity of the pH-responsive MakA protein from Vibrio cholerae. bioRxiv. doi:10.64898/2025.12.03.692023 [[DOI](https://doi.org/10.64898/2025.12.03.692023)]
-
-<br>
 
 ## Peer-reviewed Research Articles
 
@@ -90,8 +85,6 @@ each entry. A continuously updated record is available on
 
 33. **Nadeem A**, Syed Q, Baig S, Irfan M and Nadeem M (2010). Enhanced Production of Citric Acid by Aspergillus niger M-101 using Lower Alcohols. Turkish Journal of Biochemistry. 35 (1): 7-13.
 
-<br>
-
 ## Reviews, Editorials and Book Chapters
 
 1. Schmidtchen A, **Nadeem A**, Mirza H, Wallblom K, Raina DB, Shannon O, Petrlova J, and Puthia M (2025). Advancements in translational models: bridging basic infection research and clinical applications. Front Med. doi: 10.3389/fmed.2025.1730195. [[DOI](https://doi.org/10.3389/fmed.2025.1730195)]
@@ -107,8 +100,6 @@ each entry. A continuously updated record is available on
 6. Ho JCS, Rydström A, Trulsson M, Bålfors J, Storm P, Puthia M, **Nadeem A**, Svanborg C. HAMLET: functional properties and therapeutic potential. (2012). Future Oncology. 8(10):1301-13. doi: 10.2217/fon.12.122. [[DOI](https://doi.org/10.2217/fon.12.122)]
 
 7. Godaly G, Ambite I, Puthia M, **Nadeem A**, Ho J, Nagy K, Huang Y, Rydström G, Svanborg C (2016). Urinary Tract Infection Molecular Mechanisms and Clinical Translation. Pathogens. 5(1):24 [[DOI](https://doi.org/10.3390/pathogens5010024)]
-
-<br>
 
 ## Patents
 

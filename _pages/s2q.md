@@ -3,11 +3,10 @@ layout: archive
 title: "S2Q: from segmentation to quantification"
 permalink: /s2q/
 author_profile: true
+description: "A free desktop application for single-cell segmentation and quantification."
 ---
 
 {% include base_path %}
-
-<br>
 
 **S2Q** (Segmentation to Quantification) is a free desktop application, developed in our lab, that finds
 the cells in microscopy images, lets you correct the masks, measures every cell and plots the results.
@@ -25,8 +24,6 @@ per-cell intensities, draw line profiles across confocal images and measure mito
   <a href="{{ base_path }}/figures/s2q/workflow.jpg"><img src="{{ base_path }}/figures/s2q/workflow.jpg" alt="The S2Q workflow: a microscopy image is segmented, the masks are corrected, every cell is measured and the values are plotted"></a>
   <figcaption>The S2Q workflow: segment, correct, measure and plot. Corrected masks can be used to train a custom model.</figcaption>
 </figure>
-
-<br>
 
 ## The manuscript
 
@@ -55,8 +52,6 @@ The manuscript describes the application and tests it on our own imaging data:
 - **Plots and statistics.** The companion S2QPlotting draws 126 chart types from S2Q's tables or any CSV
   or Excel file, picks a suitable statistical test and says why.
 
-<br>
-
 ## See it in action
 
 <figure class="micro-wide">
@@ -73,8 +68,6 @@ The manuscript describes the application and tests it on our own imaging data:
   <a href="{{ base_path }}/figures/s2q/custom_vs_pretrained.jpg"><img src="{{ base_path }}/figures/s2q/custom_vs_pretrained.jpg" alt="Reference masks, the model trained in S2Q and the pretrained StarDist model on two test images of macrophages" loading="lazy"></a>
   <figcaption>Reference masks, the model trained in S2Q and the pretrained StarDist model on macrophage test images.</figcaption>
 </figure>
-
-<br>
 
 <p class="micro-credit">
 S2Q is released under the BSD 3-Clause licence. Figures and data: © 2026 Aftab Nadeem,

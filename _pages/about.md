@@ -1,8 +1,8 @@
 ---
+layout: home
 permalink: /
 title: "Bacterial Effector Molecules Lab"
 excerpt: "Bacteria secreted effector molecules: role in host pathogenesis and biotechnological applications"
-author_profile: true
 redirect_from:
   - /about/
   - /about.html
@@ -15,11 +15,11 @@ redirect_from:
   <div class="hero-container">
     <div class="hero-content">
       <div class="hero-badge">
-        <span class="badge-dot"></span>
+        
         Umeå University · Department of Molecular Biology · UCMR
       </div>
       <h1 class="hero-title">
-        Bacterial <span class="gradient-text-inline">Effector Molecules</span>
+        Bacterial Effector Molecules
       </h1>
       <p class="hero-subtitle">
         We use multidisciplinary approaches to uncover the molecular mechanisms of host–pathogen
@@ -44,23 +44,19 @@ redirect_from:
     to the engineering of bacterial proteins into tumour-killing agents.
   </p>
   <div class="highlights-grid">
-    <div class="highlight-card animate-on-scroll delay-1">
-      <div class="card-icon">&#x1F300;</div>
+    <div class="highlight-card">
       <h3>Membrane Tubulation by α-PFTs</h3>
       <p>Mechanisms by which α-pore-forming toxins such as MakA remodel and tubulate lipid membranes in a pH-dependent manner.</p>
     </div>
-    <div class="highlight-card animate-on-scroll delay-2">
-      <div class="card-icon">&#x26A1;</div>
+    <div class="highlight-card">
       <h3>Cellular Responses</h3>
       <p>The signalling, autophagy and cell-death programmes triggered in host cells by sublytic and lytic doses of bacterial toxins.</p>
     </div>
-    <div class="highlight-card animate-on-scroll delay-3">
-      <div class="card-icon">&#x1F9EB;</div>
+    <div class="highlight-card">
       <h3>Protein–Lipid Interactions in Pathogenesis</h3>
       <p>How microbial protein–lipid interactions and membrane vesicle cargo shape infection of the host and of environmental predators.</p>
     </div>
-    <div class="highlight-card animate-on-scroll delay-4">
-      <div class="card-icon">&#x1F48A;</div>
+    <div class="highlight-card">
       <h3>Biotechnological Applications</h3>
       <p>Engineering bacterial α-PFTs into tumoricidal protein–lipid complexes and other biomedical tools.</p>
     </div>
@@ -68,13 +64,10 @@ redirect_from:
 </section>
 
 <!-- Overview -->
-<div class="page__content" style="max-width: 900px; margin: 0 auto; padding: 80px 24px;">
-
-  <h2 style="text-align: center; margin-bottom: 8px;">What We Work On</h2>
-  <p style="text-align: center; color: #71717A; max-width: 620px; margin: 0 auto 40px;">
-    Bacteria secreted effector molecules: role in host pathogenesis and biotechnological applications
-  </p>
-
+<section class="overview">
+  <div class="overview-inner">
+    <h2 class="section-title">What We Work On</h2>
+    <div class="overview-text">
   <p>
     Every cell depends on a functional membrane. The eukaryotic plasma membrane is a dynamic barrier
     that carries out molecular transport and launches the signalling cascades that govern proliferation,
@@ -109,25 +102,26 @@ redirect_from:
     <em>Acanthamoeba castellanii</em> and mice, to follow an effector from the bacterial supernatant to the
     host pathway it rewires.
   </p>
-
-</div>
+    </div>
+  </div>
+</section>
 
 <!-- Stats Section -->
 <section class="stats-section">
   <div class="stats-grid">
-    <div class="stat-item animate-on-scroll delay-1">
+    <div class="stat-item">
       <div class="stat-number">40+</div>
       <div class="stat-label">Publications</div>
     </div>
-    <div class="stat-item animate-on-scroll delay-2">
+    <div class="stat-item">
       <div class="stat-number">3</div>
       <div class="stat-label">Patents</div>
     </div>
-    <div class="stat-item animate-on-scroll delay-3">
+    <div class="stat-item">
       <div class="stat-number">2022</div>
       <div class="stat-label">Independent Group Since</div>
     </div>
-    <div class="stat-item animate-on-scroll delay-4">
+    <div class="stat-item">
       <div class="stat-number">UCMR</div>
       <div class="stat-label">Umeå Centre for Microbial Research</div>
     </div>
@@ -142,8 +136,7 @@ redirect_from:
     during infection, one on how a single subunit of it can be turned against cancer cells.
   </p>
   <div class="highlights-grid">
-    <div class="highlight-card animate-on-scroll delay-1">
-      <div class="card-icon">&#x1F52C;</div>
+    <div class="highlight-card">
       <h3>NheABC targets mitochondria in a pH-dependent way</h3>
       <p>
         In epithelial cultures, 3D spheroids and intestinal organoids, the tripartite <em>Bacillus cereus</em>
@@ -154,8 +147,7 @@ redirect_from:
       <p><em>Cell Communication and Signaling</em> 24:500 (2026) ·
         <a href="https://doi.org/10.1186/s12964-026-03235-x">Read the paper</a></p>
     </div>
-    <div class="highlight-card animate-on-scroll delay-2">
-      <div class="card-icon">&#x1F48A;</div>
+    <div class="highlight-card">
       <h3>A bacterial protein–oleate complex kills colorectal cancer cells</h3>
       <p>
         NheA, the inactive subunit of the Nhe complex, forms a tumoricidal complex with sodium oleate
@@ -170,19 +162,30 @@ redirect_from:
   </div>
 </section>
 
+<!-- Imaging feature -->
+<section class="feature">
+  <div class="feature-inner">
+    <a class="feature-image" href="{{ base_path }}/microscopy/"><img src="{{ base_path }}/figures/microscopy/confocal_outlines.jpg" alt="Confocal image of DLD1 cells with cell outlines drawn in S2Q" loading="lazy"></a>
+    <div class="feature-text">
+      <h2 class="section-title">S2Q: measuring every cell</h2>
+      <p>S2Q is our free desktop application for microscopy images. It finds the cells, lets you correct the masks, measures each cell and plots the results, without programming.</p>
+      <p class="feature-links"><a href="{{ base_path }}/s2q/">About S2Q</a><a href="{{ base_path }}/microscopy/">Microscopy gallery</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- Latest News -->
 <section class="latest-news">
   <div class="section-header">
-    <h2>Latest News</h2>
+    <h2 class="section-title">Latest News</h2>
     <a href="{{ base_path }}/news/" class="view-all">View All &rarr;</a>
   </div>
   <div class="news-list">
     {% assign recent_news = site.news | sort: 'date' | reverse | limit: 3 %}
     {% for item in recent_news %}
-    <div class="news-item animate-on-scroll">
-      <div class="news-date">{{ item.date | date: "%B %d, %Y" }}</div>
-      <h3 class="news-title">{{ item.title }}</h3>
-      <p class="news-excerpt">{{ item.excerpt | strip_html | truncatewords: 30 }}</p>
+    <div class="news-item">
+      <time class="news-date" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%-d %B %Y" }}</time>
+      <h3 class="news-title"><a href="{{ base_path }}{{ item.url }}">{{ item.title | markdownify | remove: "<p>" | remove: "</p>" }}</a></h3>
     </div>
     {% endfor %}
   </div>

@@ -3,11 +3,10 @@ layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
+description: "How bacterial effector proteins engage host membranes, and how we put them to use."
 ---
 
 {% include base_path %}
-
-<br>
 
 All living cells depend on functional biological membranes. The cell membrane separates the extracellular
 environment from the intracellular space where the biochemistry of life takes place, and in eukaryotes it is
@@ -27,34 +26,30 @@ phenomenon: cell membrane tubulation by the α-PFT MakA (motility-associated kil
 lipid membranes and what the host cell does in response, and to harness these toxins for biotechnological
 applications — one of the most promising being cancer treatment.
 
-<br>
-
 ## Specific Aims
 
 <div class="highlights-grid">
   <div class="highlight-card">
-    <div class="card-icon">&#x1F300;</div>
-    <h3>1 · Membrane tubulation by α-PFTs</h3>
+    <span class="card-label">Aim 1</span>
+    <h3>Membrane tubulation by α-PFTs</h3>
     <p>To investigate the mechanisms involved in the tubulation of lipid membranes by α-pore-forming toxins.</p>
   </div>
   <div class="highlight-card">
-    <div class="card-icon">&#x26A1;</div>
-    <h3>2 · Cellular responses</h3>
+    <span class="card-label">Aim 2</span>
+    <h3>Cellular responses</h3>
     <p>Mechanisms associated with the cellular responses triggered by α-PFTs.</p>
   </div>
   <div class="highlight-card">
-    <div class="card-icon">&#x1F9EB;</div>
-    <h3>3 · Protein–lipid interactions in pathogenesis</h3>
+    <span class="card-label">Aim 3</span>
+    <h3>Protein–lipid interactions in pathogenesis</h3>
     <p>To understand the role of microbial protein–lipid interactions in host cell pathogenesis.</p>
   </div>
   <div class="highlight-card">
-    <div class="card-icon">&#x1F48A;</div>
-    <h3>4 · Biotechnology</h3>
+    <span class="card-label">Aim 4</span>
+    <h3>Biotechnology</h3>
     <p>Biotechnological applications of bacterial α-PFTs.</p>
   </div>
 </div>
-
-<br>
 
 ## Model Effectors
 
@@ -80,15 +75,11 @@ bacteria adapt to predation by amoebae — an interaction proposed to be an orig
 and we work on *Acinetobacter baumannii* biofilm and phase variation, and on *Yersinia pseudotuberculosis*
 translocon assemblies.
 
-<br>
-
 ## Model Systems
 
 We use several complementary model systems to investigate the role of pore-forming toxins in bacterial
 pathogenesis: intestinal organoids, 3D spheroids, *Acanthamoeba castellanii*, cultured mammalian cell
 lines and murine infection models.
-
-<br>
 
 ## Imaging and Quantification
 
@@ -96,8 +87,6 @@ To measure what toxins do to cells, one cell at a time, we developed **S2Q**, a 
 that segments cells in microscopy images, lets us correct the masks, measures every cell and plots the
 results. Read more on the [S2Q page]({{ base_path }}/s2q/), or browse images from the project in our
 [microscopy gallery]({{ base_path }}/microscopy/).
-
-<br>
 
 ## Related Links
 

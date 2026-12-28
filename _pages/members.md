@@ -3,32 +3,14 @@ layout: archive
 title: "Team"
 permalink: /members/
 author_profile: true
+description: "The people behind the research, past and present."
 ---
 
 {% include base_path %}
 
-<div class="masthead1">
-  <div class="masthead__inner-wrap1">
-    <div class="masthead__menu1">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item"><a href="#PI">PI</a></li>
-          <li class="masthead__menu-item"><a href="#Current">Current Members</a></li>
-          <li class="masthead__menu-item"><a href="#Alumni">Alumni</a></li>
-          <li class="masthead__menu-item"><a href="#Students">Project Students</a></li>
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
-  </div>
-</div>
-
-<h2 id="PI"></h2>
-
 ## Principal Investigator
 
-<div class="members-grid">
+<div class="members-grid members-grid--pi">
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Aftab Nadeem</h3>
@@ -55,12 +37,6 @@ author_profile: true
   </div>
 </div>
 
-<br><br>
-
----
-
-<h2 id="Current"></h2>
-
 ## Current Members
 
 <div class="members-grid">
@@ -84,15 +60,9 @@ author_profile: true
   </div>
 </div>
 
-<br><br>
-
----
-
-<h2 id="Alumni"></h2>
-
 ## Alumni
 
-<div class="members-grid">
+<div class="members-grid members-grid--compact">
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Naeem Ullah</h3>
@@ -107,94 +77,72 @@ author_profile: true
   </div>
 </div>
 
-<br>
-
-<h2 id="Students"></h2>
-
 ### Former Project and Exchange Students
 
-<div class="members-grid">
+<div class="members-grid members-grid--compact">
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Anne Yska</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Mikael Philips</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Rasmus Sten</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Noor Khamees</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Omar Drame</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Valero Pareja Eva</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Ellen Tönus Täveby</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Isabella Björk</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Raswati Pant</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Fabia Becker</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Pallavi Mehta</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Hamitha CH</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
   <div class="member-card">
     <div class="member-info">
       <h3 class="member-name">Yoshimura Mai</h3>
-      <p class="member-role">Project Student</p>
     </div>
   </div>
 </div>
-
-<br>
-
-*To add a photograph, place the image in <code>figures/members/</code> and insert
-`<img src="{{ base_path }}/figures/members/NAME.jpg" class="member-photo">` at the top of the card.*

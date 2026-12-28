@@ -1,13 +1,18 @@
 ---
 layout: archive
-title: "Our News"
+title: "News"
 permalink: /news/
-author_profile: true
+description: "Papers, software and other updates from the lab."
 ---
 
 {% include base_path %}
 
+<div class="news-list">
 {% assign sorted_news = site.news | sort: "date" | reverse %}
-{% for post in sorted_news %}
-  {% include archive-single.html %}
+{% for item in sorted_news %}
+  <article class="news-item">
+    <time class="news-date" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%-d %B %Y" }}</time>
+    <h2 class="news-title"><a href="{{ base_path }}{{ item.url }}">{{ item.title | markdownify | remove: "<p>" | remove: "</p>" }}</a></h2>
+  </article>
 {% endfor %}
+</div>

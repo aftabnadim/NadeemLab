@@ -5,8 +5,6 @@ collection: news
 date: 2026-04-11
 ---
 
-<br>
-
 Published in **Cell Death Discovery** (12:182): the tumoricidal activity of human α-lactalbumin complexes
 such as HAMLET is well documented, but whether bacterial α-helical proteins can form analogous anticancer
 complexes had not been explored. We show that they can.

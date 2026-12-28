@@ -12,13 +12,15 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
-  {% include sidebar.html %}
+<header class="page-header">
+  <div class="page-header__inner">
+    <h1 class="page__title">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
+    {% if page.description %}<p class="page-header__lead">{{ page.description }}</p>{% endif %}
+  </div>
+</header>
 
+<div id="main" role="main">
   <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
-    {% endunless %}
     {{ content }}
   </div>
 </div>

@@ -3,19 +3,16 @@ layout: archive
 title: "Microscopy"
 permalink: /microscopy/
 author_profile: true
+description: "Fluorescence and phase-contrast images from our segmentation project."
 ---
 
 {% include base_path %}
-
-<br>
 
 Imaging is at the centre of how we study bacterial toxins: we watch what they do to host cell membranes,
 mitochondria and nuclei, and then measure it cell by cell. The images below come from our segmentation
 project, in which we built [S2Q]({{ base_path }}/s2q/), a desktop application that finds every cell in a
 microscopy image, lets us correct the masks and measures each cell. Outlines drawn on an image are
 segmentation masks made in S2Q. Click any image to see it larger.
-
-<br>
 
 ## Mitochondrial membrane potential after *Bacillus cereus* toxin exposure
 
@@ -43,8 +40,6 @@ condition. Spark Cyto (Tecan), 10×; central crops of each field.
     <figcaption>Control field with the corrected S2Q masks (nuclei, grown by 10 pixels) used to measure TMRM per cell</figcaption>
   </figure>
 </div>
-
-<br>
 
 ## Confocal imaging of DLD1 cells
 
@@ -74,8 +69,6 @@ marks an intensity profile drawn across the cells in the S2Q editor.
   </figure>
 </div>
 
-<br>
-
 ## Segmenting macrophages in phase contrast
 
 RAW 264.7 macrophages imaged in phase contrast (Spark Cyto, Tecan). Pretrained models made for fluorescent
@@ -92,8 +85,6 @@ seen.
     <figcaption>The most crowded test image, outlined by the trained model</figcaption>
   </figure>
 </div>
-
-<br>
 
 <p class="micro-credit">
 Images: <a href="https://huggingface.co/datasets/aftabnadim/S2Q-segmentation-data">S2Q segmentation dataset</a>,

@@ -1,29 +1,19 @@
 {% include base_path %}
 
+<a class="skip-link" href="#main">Skip to content</a>
 <div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-            {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            {% assign nav_url = link.url | remove: 'index.html' %}
-            {% if page.url == nav_url or page.url contains nav_url and nav_url != '/' %}
-              {% assign active_class = 'active' %}
-            {% else %}
-              {% assign active_class = '' %}
-            {% endif %}
-            <li class="masthead__menu-item {{ active_class }}"><a href="{% if link.url contains 'http' %}{{ link.url }}{% else %}{{ nav_url | relative_url }}{% endif %}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+  <div class="masthead__bar">
+    <a class="brand" href="{{ base_path }}/">
+      <img src="{{ base_path }}/images/lab-logo.png" alt="" width="44" height="44">
+      <span class="brand__text"><strong>Nadeem Lab</strong><span>Bacterial Effector Molecules</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <nav id="main-menu" class="main-menu" aria-label="Main">
+      <ul>
+        {% for link in site.data.navigation.main %}
+        <li><a href="{{ link.url | relative_url }}"{% if page.url contains link.url %} class="active" aria-current="page"{% endif %}>{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
   </div>
 </div>
