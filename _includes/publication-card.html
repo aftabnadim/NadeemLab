@@ -1,0 +1,8 @@
+<a class="paper-card" href="{{ base_path }}{{ p.url }}">
+  <img src="{{ base_path }}/figures/{{ p.card }}" alt="{{ p.card_alt }}" loading="lazy">
+  <span class="paper-card__body">
+    <span class="card-label">{% if p.kind %}{{ p.kind }}, {% endif %}{{ p.journal }}, {{ p.year }}</span>
+    <span class="paper-card__title">{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip_newlines }}</span>
+    <span class="paper-card__lead">{{ p.description }}</span>
+  </span>
+</a>

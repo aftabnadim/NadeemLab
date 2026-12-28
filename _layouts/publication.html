@@ -1,0 +1,52 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<header class="page-header page-header--paper">
+  <div class="page-header__inner">
+    <p class="paper-meta">{% if page.kind %}{{ page.kind }}, {% endif %}{{ page.journal }}, {{ page.year }}</p>
+    <h1 class="page__title">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>
+    <p class="page-header__lead">{{ page.description }}</p>
+  </div>
+</header>
+
+<div id="main" role="main">
+  <article class="page">
+    <div class="page__content">
+      <div class="paper-intro">
+        <div>
+          {{ content }}
+          <p class="paper-authors">{{ page.authors | markdownify | remove: "<p>" | remove: "</p>" }}</p>
+          <div class="s2q-links">
+            <a href="https://doi.org/{{ page.doi }}" class="btn-modern btn-hero-primary">Read the {% if page.kind %}{{ page.kind | downcase }}{% else %}article{% endif %}</a>
+            <a href="{{ base_path }}/publications/" class="btn-modern btn-hero-secondary">All publications</a>
+          </div>
+        </div>
+        <div class="paper-findings">
+          <h2>{% if page.kind == "Editorial" %}Main points{% else %}What we found{% endif %}</h2>
+          <ul>{% for f in page.findings %}<li>{{ f | markdownify | remove: "<p>" | remove: "</p>" }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+
+      <div class="paper-figures{% if page.images.size == 2 %} paper-figures--single{% endif %}">
+        {% for i in page.images %}
+        <figure>
+          <a href="{{ base_path }}/figures/{{ i.src }}"><img src="{{ base_path }}/figures/{{ i.src }}" alt="{{ i.alt }}"{% unless forloop.first %} loading="lazy"{% endunless %}></a>
+          <figcaption>{{ i.caption | markdownify | remove: "<p>" | remove: "</p>" }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+
+      <p class="micro-credit">
+        {% if page.no_article_figures %}This page shows no figures from the {{ page.kind | downcase }} itself.
+        {% else %}Figures from {{ page.authors | split: "," | first | remove: "*" }} et al., <em>{{ page.journal }}</em> ({{ page.year }}),
+        <a href="https://doi.org/{{ page.doi }}">doi.org/{{ page.doi }}</a>, © the authors, licensed under
+        <a href="{{ page.licence_url }}">{{ page.licence }}</a>.
+        {% if page.licence contains "ND" %}They are reproduced complete and unchanged.{% else %}Some are cropped to single panels. Captions are shortened from the article.{% endif %}{% endif %}
+        {% assign ill = false %}{% for i in page.images %}{% if i.src contains 'illustrations/' %}{% assign ill = true %}{% endif %}{% endfor %}{% if ill %}The illustration is an original drawing for this website and does not show data.{% endif %}
+      </p>
+    </div>
+  </article>
+</div>

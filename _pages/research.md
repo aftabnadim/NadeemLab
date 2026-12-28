@@ -29,25 +29,41 @@ applications — one of the most promising being cancer treatment.
 ## Specific Aims
 
 <div class="highlights-grid">
-  <div class="highlight-card">
-    <span class="card-label">Aim 1</span>
-    <h3>Membrane tubulation by α-PFTs</h3>
-    <p>To investigate the mechanisms involved in the tubulation of lipid membranes by α-pore-forming toxins.</p>
+  <div class="highlight-card aim-card">
+    <a class="aim-card__image" href="{{ base_path }}/publications/maka-membrane-tubulation-mechanism/"><img src="{{ base_path }}/figures/publications/card-aim-maka.jpg" alt="Red blood cell covered in thin membrane tubules after exposure to MakA" loading="lazy"></a>
+    <div class="aim-card__body">
+      <span class="card-label">Aim 1</span>
+      <h3>Membrane tubulation by α-PFTs</h3>
+      <p>To investigate the mechanisms involved in the tubulation of lipid membranes by α-pore-forming toxins.</p>
+      <p class="aim-card__credit">A red blood cell exposed to MakA, covered in membrane tubules. Cropped from <a href="https://doi.org/10.7554/eLife.73439">Nadeem et al., <em>eLife</em> 2022</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
-  <div class="highlight-card">
-    <span class="card-label">Aim 2</span>
-    <h3>Cellular responses</h3>
-    <p>Mechanisms associated with the cellular responses triggered by α-PFTs.</p>
+  <div class="highlight-card aim-card">
+    <a class="aim-card__image" href="{{ base_path }}/publications/clya-vesicles-epigenetic-modulation/"><img src="{{ base_path }}/figures/publications/card-cly.jpg" alt="Red bacterial vesicles inside green lysosomes of a colon cancer cell" loading="lazy"></a>
+    <div class="aim-card__body">
+      <span class="card-label">Aim 2</span>
+      <h3>Cellular responses</h3>
+      <p>Mechanisms associated with the cellular responses triggered by α-PFTs.</p>
+      <p class="aim-card__credit">Vesicles that carry ClyA (red) in the lysosomes (green) of a colon cancer cell. Cropped from <a href="https://doi.org/10.1002/jev2.70149">Toh et al., <em>J Extracell Vesicles</em> 2025</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+    </div>
   </div>
-  <div class="highlight-card">
-    <span class="card-label">Aim 3</span>
-    <h3>Protein–lipid interactions in pathogenesis</h3>
-    <p>To understand the role of microbial protein–lipid interactions in host cell pathogenesis.</p>
+  <div class="highlight-card aim-card">
+    <a class="aim-card__image" href="{{ base_path }}/publications/nheabc-mitochondria-wound-infection/"><img src="{{ base_path }}/figures/publications/card-nhe.jpg" alt="Cells with green, rounded mitochondria and blue nuclei" loading="lazy"></a>
+    <div class="aim-card__body">
+      <span class="card-label">Aim 3</span>
+      <h3>Protein–lipid interactions in pathogenesis</h3>
+      <p>To understand the role of microbial protein–lipid interactions in host cell pathogenesis.</p>
+      <p class="aim-card__credit">NheABC rounds the mitochondria (green) of epithelial cells. The mitochondrial lipid cardiolipin promotes its activity. Cropped from <a href="https://doi.org/10.1186/s12964-026-03235-x">Ullah et al., <em>Cell Commun Signal</em> 2026</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
-  <div class="highlight-card">
-    <span class="card-label">Aim 4</span>
-    <h3>Biotechnology</h3>
-    <p>Biotechnological applications of bacterial α-PFTs.</p>
+  <div class="highlight-card aim-card">
+    <a class="aim-card__image" href="{{ base_path }}/publications/bacterial-protein-oleate-complexes-ferroptosis/"><img src="{{ base_path }}/figures/publications/card-nao.jpg" alt="Tumour spheroid in cyan surrounded by red NheA-oleate complexes" loading="lazy"></a>
+    <div class="aim-card__body">
+      <span class="card-label">Aim 4</span>
+      <h3>Biotechnology</h3>
+      <p>Biotechnological applications of bacterial α-PFTs.</p>
+      <p class="aim-card__credit">A tumour spheroid (cyan) under attack by NheA-oleate (red), a bacterial protein turned into a tumour-killing complex. Cropped from <a href="https://doi.org/10.1038/s41420-026-03097-9">Ullah et al., <em>Cell Death Discov</em> 2026</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
 </div>
 
@@ -59,6 +75,11 @@ is internalised, and at acidic pH oligomerises and tubulates lipid bilayers. In 
 β-catenin signalling and the PIP5K1α/Akt axis, and it induces a noncanonical form of autophagy that spatially
 inhibits the canonical pathway.
 
+<figure class="micro-wide">
+  <a href="{{ base_path }}/figures/illustrations/tubulation.jpg"><img src="{{ base_path }}/figures/illustrations/tubulation.jpg" alt="Drawing of a host membrane with three tubules wrapped by MakA" loading="lazy"></a>
+  <figcaption>Illustration, not data: MakA assembles around membrane tubules at low pH.</figcaption>
+</figure>
+
 **NheABC of *Bacillus cereus*.** The tripartite Nhe enterotoxin behaves as a pH-dependent cytotoxin that
 targets mitochondria and promotes bacterial colonisation and local inflammation in a murine wound infection
 model. Complexes of the NheA subunit with sodium oleate kill colorectal cancer cells by a ferroptosis-like
@@ -69,6 +90,11 @@ proteins, like their human counterparts, can be engineered into tumoricidal comp
 study vesicle-associated cargo such as the *V. cholerae* haemagglutinin protease HapA, which disrupts tight
 and adherens junctions, and sublytic pore-forming activity from commensal bacteria that epigenetically
 modulates tumour-affiliated protein expression.
+
+<figure class="micro-wide">
+  <a href="{{ base_path }}/figures/illustrations/barrier.jpg"><img src="{{ base_path }}/figures/illustrations/barrier.jpg" alt="Drawing of an epithelium with intact junctions on the left and degraded junctions on the right" loading="lazy"></a>
+  <figcaption>Illustration, not data: vesicles that carry HapA leave the junction proteins of the gut epithelium degraded.</figcaption>
+</figure>
 
 **Host and environmental models.** Beyond mammalian cells we use *Acanthamoeba castellanii* to ask how
 bacteria adapt to predation by amoebae — an interaction proposed to be an origin of virulence towards humans —

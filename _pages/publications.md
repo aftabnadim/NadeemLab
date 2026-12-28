@@ -13,6 +13,14 @@ each entry. A continuously updated record is available on
 [ORCID 0000-0002-1439-6216](https://orcid.org/0000-0002-1439-6216) and on the
 [Umeå University group page](https://www.umu.se/en/research/groups/aftab-nadeem-lab/).
 
+## Recent papers in pictures
+
+Papers from 2024 to 2026, each with a short summary and its figures.
+
+<div class="paper-grid">
+{% assign papers = site.publications | sort: "order" %}{% for p in papers %}{% include publication-card.html %}{% endfor %}
+</div>
+
 ## Preprints
 
 1. Alam A, Yabrag A, Ullah N, Sten R, Åden J, Bodra N, Pace H, Bally M, Persson K, Uhlin BE, Wai SN, **Nadeem A** (2026). Mechanisms involved in the lipid membrane tubulation activity of the pH-responsive MakA protein from Vibrio cholerae. bioRxiv. doi:10.64898/2025.12.03.692023 [[DOI](https://doi.org/10.64898/2025.12.03.692023)]
@@ -27,7 +35,7 @@ each entry. A continuously updated record is available on
 
 4. Baryalai P, Irenaeus D, Toh E, Ramstedt M, Uhlin BE, **Nadeem A**\*, Wai SN\* (2025). Hemagglutinin Protease HapA Associated With Vibrio cholerae Outer Membrane Vesicles (OMVs) Disrupts Tight and Adherens Junctions. Journal of Extracellular Vesicles. 14:e70092. doi.org/10.1002/jev2.70092. \*co-corresponding author. [[DOI](https://doi.org/10.1002/jev2.70092)]
 
-5. Yabrag A, Ullah N, Baryalai P, Ahmad A, Zlatkov N, Toh E, Lindbäck T, Uhlin BE, Wai SN, **Nadeem A** (2025). A new understanding of Acanthamoeba castellanii: dispelling the role of bacterial pore-forming toxins in cyst formation and amoebicidal actions. Cell Death Discovery. 11(1):66. doi: 10.1038/s41420-025-02345-8. [[DOI](https://doi.org/10.1038/s41420-025-02345-8)]
+5. Yabrag A, Ullah N, Baryalai P, Ahmad I, Zlatkov N, Toh E, Lindbäck T, Uhlin BE, Wai SN, **Nadeem A** (2025). A new understanding of Acanthamoeba castellanii: dispelling the role of bacterial pore-forming toxins in cyst formation and amoebicidal actions. Cell Death Discovery. 11(1):66. doi: 10.1038/s41420-025-02345-8. [[DOI](https://doi.org/10.1038/s41420-025-02345-8)]
 
 6. Rehman UZ, Obi I, **Nadeem A**, Tegtmeyer N, Backert S, Arnqvist A (2025). Bacterial Extracellular Vesicles Exploit Filopodial Surfing and Retraction Mechanisms to Reach the Host Cell Body in an Actin-Dependent Manner. Journal of Extracellular Vesicles. 14:e70107. doi.org/10.1002/jev2.70107. [[DOI](https://doi.org/10.1002/jev2.70107)]
 
@@ -35,7 +43,7 @@ each entry. A continuously updated record is available on
 
 8. Bodra N, Toh E, **Nadeem A**, Wai SN and Persson K. MakC and MakD are two proteins associated with a tripartite toxin of Vibrio cholerae. Frontiers in Microbiology. 15:1457850. doi: 10.3389/fmicb.2024.1457850. [[DOI](https://doi.org/10.3389/fmicb.2024.1457850)]
 
-9. Mushtaq F\*, **Nadeem A**\*, Yabrag A, Karah N, Zlatkov N, Wai SN, Uhlin BE, Ahmad I (2024). Colony phase variation switch modulates antimicrobial tolerance and biofilm formation in Acinetobacter baumannii. Microbiology Spectrum. e0295623. doi: 10.1128/spectrum.02956-23. \*Equal contribution [[DOI](https://doi.org/10.1128/spectrum.02956-23)]
+9. Mushtaq F\*, **Nadeem A**\*, Yabrag A, Bala A, Karah N, Zlatkov N, Wai SN, Uhlin BE, Ahmad I (2024). Colony phase variation switch modulates antimicrobial tolerance and biofilm formation in Acinetobacter baumannii. Microbiology Spectrum. e0295623. doi: 10.1128/spectrum.02956-23. \*Equal contribution [[DOI](https://doi.org/10.1128/spectrum.02956-23)]
 
 10. Farag SI, Francis MK, Gurung JM, Wai SN, Stenlund H, Francis MS\*, **Nadeem A**\* (2023). Macrophage innate immune responses delineate between defective translocon assemblies produced by Yersinia pseudotuberculosis YopD mutants. Virulence. 14(1):2249790. \*co-corresponding author. [[DOI](https://doi.org/10.1080/21505594.2023.2249790)]
 

@@ -3,18 +3,67 @@ layout: archive
 title: "Microscopy"
 permalink: /microscopy/
 author_profile: true
-description: "Fluorescence and phase-contrast images from our segmentation project."
+description: "Images from our recent papers and from our segmentation project."
 ---
 
 {% include base_path %}
 
 Imaging is at the centre of how we study bacterial toxins: we watch what they do to host cell membranes,
-mitochondria and nuclei, and then measure it cell by cell. The images below come from our segmentation
-project, in which we built [S2Q]({{ base_path }}/s2q/), a desktop application that finds every cell in a
-microscopy image, lets us correct the masks and measures each cell. Outlines drawn on an image are
-segmentation masks made in S2Q. Click any image to see it larger.
+mitochondria and nuclei, and then measure it cell by cell. The images below come from our recent papers and from
+our segmentation project. Click any image to see it larger.
 
-## Mitochondrial membrane potential after *Bacillus cereus* toxin exposure
+## From our recent papers
+
+Organoids, tumour spheroids, bacterial vesicles and amoebae from papers of the last few years. Each title opens the
+page about the paper, with full captions and credits.
+
+<div class="micro-gallery">
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-hap.jpg"><img src="{{ base_path }}/figures/publications/card-hap.jpg" alt="Intestinal organoid with red bacterial vesicles" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/hapa-omv-epithelial-junctions/">Intestinal organoid with <em>V. cholerae</em> vesicles (red)</a>. Cropped from Baryalai et al. 2025, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-tmrm.jpg"><img src="{{ base_path }}/figures/publications/card-tmrm.jpg" alt="Uninfected intestinal organoid with red mitochondria and blue nuclei" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/nheabc-mitochondria-wound-infection/">Intestinal organoid, uninfected, with active mitochondria (red)</a>. Cropped from Ullah et al. 2026, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-spheroid.jpg"><img src="{{ base_path }}/figures/publications/card-spheroid.jpg" alt="Tumour spheroid glowing red" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/bacterial-protein-oleate-complexes-ferroptosis/">Untreated tumour spheroid with active mitochondria (red)</a>. Cropped from Ullah et al. 2026, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-cly.jpg"><img src="{{ base_path }}/figures/publications/card-cly.jpg" alt="Red vesicles in green lysosomes" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/clya-vesicles-epigenetic-modulation/">Bacterial vesicles (red) in lysosomes (green) of a colon cancer cell</a>. Cropped from Toh et al. 2025, <a class="micro-paper" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-bau.jpg"><img src="{{ base_path }}/figures/publications/card-bau.jpg" alt="Green bacteria inside a red amoeba" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/acinetobacter-colony-phase-variation/"><em>A. baumannii</em> (green) inside an amoeba (actin, red)</a>. Cropped from Mushtaq, Nadeem et al. 2024, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-aca.jpg"><img src="{{ base_path }}/figures/publications/card-aca.jpg" alt="Amoeba cysts outlined in magenta" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/acanthamoeba-pore-forming-toxins/">Cysts of the amoeba <em>A. castellanii</em> with <em>R. eutropha</em></a>. Cropped from Yabrag et al. 2025, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-mkasem.jpg"><img src="{{ base_path }}/figures/publications/card-mkasem.jpg" alt="Red blood cell covered in tubules" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/maka-membrane-tubulation-mechanism/">Red blood cell covered in MakA tubules</a>. Cropped from Nadeem et al., <em>eLife</em> 2022, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ base_path }}/figures/publications/card-nhe.jpg"><img src="{{ base_path }}/figures/publications/card-nhe.jpg" alt="Cells with rounded green mitochondria" loading="lazy"></a>
+    <figcaption><a class="micro-paper" href="{{ base_path }}/publications/nheabc-mitochondria-wound-infection/">Mitochondria (green) rounded by the NheABC toxin</a>. Cropped from Ullah et al. 2026, <a class="micro-paper" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+  </figure>
+</div>
+
+<figure class="micro-wide">
+  <a href="{{ base_path }}/figures/publications/bev-em.jpg"><img src="{{ base_path }}/figures/publications/bev-em.jpg" alt="Electron micrographs of bacterial vesicles attached to thin cell extensions" loading="lazy"></a>
+  <figcaption><a href="{{ base_path }}/publications/extracellular-vesicles-filopodial-surfing/">Bacterial extracellular vesicles (BEVs) on the thin extensions of a host cell</a>, seen by electron microscopy. Scale bars, 0.5 µm. Fig. 3 of Rehman et al. 2025, unchanged, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</figcaption>
+</figure>
+
+## From our segmentation project
+
+In this project we built [S2Q]({{ base_path }}/s2q/), a desktop application that finds every cell in a
+microscopy image, lets us correct the masks and measures each cell. Outlines drawn on an image are
+segmentation masks made in S2Q.
+
+### Mitochondrial membrane potential after *Bacillus cereus* toxin exposure
 
 DLD1 colorectal cancer cells stained with TMRM (red), which accumulates in mitochondria with an intact
 membrane potential, and Hoechst 33342 (blue, nuclei). In these fields, the TMRM signal is lower after
@@ -41,7 +90,7 @@ condition. Spark Cyto (Tecan), 10×; central crops of each field.
   </figure>
 </div>
 
-## Confocal imaging of DLD1 cells
+### Confocal imaging of DLD1 cells
 
 Confocal images of DLD1 cells (Leica SP8, 63×/1.40 oil). The straight yellow line in the second image
 marks an intensity profile drawn across the cells in the S2Q editor.
@@ -69,7 +118,7 @@ marks an intensity profile drawn across the cells in the S2Q editor.
   </figure>
 </div>
 
-## Segmenting macrophages in phase contrast
+### Segmenting macrophages in phase contrast
 
 RAW 264.7 macrophages imaged in phase contrast (Spark Cyto, Tecan). Pretrained models made for fluorescent
 nuclei miss these cells, so we trained a custom StarDist model in S2Q and tested it on 30 images it had not
@@ -87,7 +136,7 @@ seen.
 </div>
 
 <p class="micro-credit">
-Images: <a href="https://huggingface.co/datasets/aftabnadim/S2Q-segmentation-data">S2Q segmentation dataset</a>,
+Images from the segmentation project: <a href="https://huggingface.co/datasets/aftabnadim/S2Q-segmentation-data">S2Q segmentation dataset</a>,
 © 2026 Aftab Nadeem, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 The TMRM images are cropped from the full fields. From Khan ZA, Yabrag A, Khan Z, Nadeem A. <em>S2Q: A desktop
 application for single cell segmentation and quantification</em> (manuscript, 2026).
