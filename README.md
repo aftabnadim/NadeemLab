@@ -7,9 +7,7 @@ applications.
 **Live site** → https://aftabnadim.github.io/NadeemLab/
 
 Built with Jekyll on the [AcademicPages](https://github.com/academicpages/academicpages.github.io) fork of
-the [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/) theme, following the
-layout and component structure of the Li Yu Lab site
-(https://github.com/LiYu-Lab-Tsinghua/LiYu-Lab-Tsinghua.github.io), re-skinned and rewritten for this lab.
+the [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/) theme.
 
 ## Local preview
 
